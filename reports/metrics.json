@@ -1,0 +1,17 @@
+{
+  "median_baseline": {
+    "rmsle": 0.8116,
+    "mae_minutes": 10.05,
+    "median_error_minutes": 5.32
+  },
+  "linear_regression": {
+    "rmsle": 0.5917,
+    "mae_minutes": 8.07,
+    "median_error_minutes": 3.38
+  },
+  "lightgbm": {
+    "rmsle": 0.44,
+    "mae_minutes": 5.33,
+    "median_error_minutes": 1.95
+  }
+}
