@@ -126,3 +126,6 @@ or run `notebooks/01_eda_and_cleaning.ipynb` and then `notebooks/02_modeling.ipy
 
 ## Tech stack
 Python · pandas · NumPy · scikit-learn · LightGBM · XGBoost · Matplotlib · Seaborn · SHAP · pytest
+
+## License
+This project is licensed under the [MIT License](LICENSE). The NYC taxi data belongs to its original providers and is subject to the [Kaggle competition rules](https://www.kaggle.com/c/nyc-taxi-trip-duration/rules).
