@@ -1,7 +1,9 @@
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
 .ipynb_checkpoints/
-data/
 .env
+.DS_Store
+
+# data and trained models are not committed
+data/
+models/
